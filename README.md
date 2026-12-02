@@ -51,7 +51,7 @@ VID/PID **0x1209 / 0x000B**. Wire Pico GP4/GP5 → J2 SDA/SCL.
 | Edge power | `+3V3` (default PSRAM + SPD), `+1V2` (reserved edge rail), `GND` |
 | SPD bus | I2C addr `0x50`, SDA/SCL on edge + J2 |
 | Probe | J2: 1=+3V3, 2=GND, 3=SDA, 4=SCL |
-| Firmware | USB-CDC printf of first 16 SPD bytes |
+| Firmware | USB-CDC report of first 16 SPD bytes |
 
 Open the USB CDC serial port with DTR asserted to receive one probe line per second. Successful reads report the first 16 bytes. An EEPROM timeout or short read reports a diagnostic instead of producing a partial data line.
 
