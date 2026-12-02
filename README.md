@@ -53,6 +53,8 @@ VID/PID **0x1209 / 0x000B**. Wire Pico GP4/GP5 → J2 SDA/SCL.
 | Probe | J2: 1=+3V3, 2=GND, 3=SDA, 4=SCL |
 | Firmware | USB-CDC printf of first 16 SPD bytes |
 
+Open the USB CDC serial port with DTR asserted to receive one probe line per second. Successful reads report the first 16 bytes. An EEPROM timeout or short read reports a diagnostic instead of producing a partial data line.
+
 ## Related
 
 - [#110](https://github.com/squirelworks/international-squirrel-machines/issues/110)
