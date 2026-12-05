@@ -1,6 +1,6 @@
 # Reproducing the ISM Memory (RAM modules)
 
-The source baseline is [monorepo revision 1e7f6c93](https://github.com/squirelworks/international-squirrel-machines/tree/1e7f6c93bb9fa88a6060b67d5cb8532861da5914/memory). The standalone generator lives in `scripts/build_memory.py`. It consumes the shared KiCad library (`ism-kicad-library`) and Python build helpers (`ism-hardware-build-tools`).
+The standalone generator lives in `scripts/build_memory.py`. It consumes the shared KiCad library (`ism-kicad-library`) and Python build helpers (`ism-hardware-build-tools`).
 
 Pinned tips used by CI:
 
