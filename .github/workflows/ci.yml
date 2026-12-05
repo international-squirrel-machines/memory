@@ -175,6 +175,8 @@ jobs:
           set -euo pipefail
           ln -sfn .deps/library common
           ln -sfn library .deps/common
+          # Real scripts/ dir cannot be replaced by ln -sfn; overlay like the board job.
+          rm -rf scripts
           ln -sfn .deps/build-tools scripts
           ln -sfn .deps/cad-verifier tools
           test -f tools/cad_verify.py
@@ -275,6 +277,8 @@ jobs:
           set -euo pipefail
           ln -sfn .deps/library common
           ln -sfn library .deps/common
+          # Real scripts/ dir cannot be replaced by ln -sfn; overlay like the board job.
+          rm -rf scripts
           ln -sfn .deps/build-tools scripts
           ln -sfn .deps/cad-verifier tools
           test -f tools/cad_verify.py
